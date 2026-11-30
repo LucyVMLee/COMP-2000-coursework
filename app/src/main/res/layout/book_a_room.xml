@@ -75,6 +75,9 @@
                         android:layout_marginTop="0dp"
                         android:layout_marginRight="0dp"
                         android:layout_weight="1"
+
+                        android:backgroundTint="@color/button_colour2"
+                        android:textColor="@color/txt"
                         android:text="Profile" />
 
 

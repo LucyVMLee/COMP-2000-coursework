@@ -67,8 +67,8 @@
                     android:id="@+id/textView2"
                     android:fontFamily="sans-serif"
                     android:text="Login"
-                    android:textColor="@color/corporate_blue"
-                    android:textSize="25dp"
+                    android:textSize="35sp"
+                    android:textColor="@color/txt"
                  />
             </LinearLayout>
             <LinearLayout
@@ -83,6 +83,7 @@
                 android:layout_height="112dp"
                 android:text="Manager"
                 android:textSize="25dp"
+                android:backgroundTint="@color/date_button"
                  />
 
             <Button
@@ -91,6 +92,7 @@
                 android:layout_height="112dp"
                 android:text="Employee"
                 android:textSize="25dp"
+                android:backgroundTint="@color/date_button"
                 />
             </LinearLayout>
 
