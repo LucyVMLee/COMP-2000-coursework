@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:title="Home"
+        android:id="@+id/homebtn"/>
+    <item  android:title="My bookings"
+        android:id="@+id/my_bookings"/>
+    <item android:title="Pending employee reyqests"
+        android:id="@+id/pending_requests"/>
+    <item android:title="Employee delete booking requests"
+        android:id="@+id/delete_requests"/>
+    <item android:title="Room availabilitiy"
+        android:id="@+id/room_availabilities"/>
+    <item android:title="Help"
+        android:id="@+id/help"/>
+    <item android:title="Logout"
+        android:id="@+id/logoutbtn"/>
+</menu>

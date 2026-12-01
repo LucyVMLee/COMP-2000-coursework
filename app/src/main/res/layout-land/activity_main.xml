@@ -78,7 +78,7 @@
                 android:orientation="vertical"
                 android:paddingBottom="50dp">
             <Button
-                android:id="@+id/button"
+                android:id="@+id/managerlog"
                 android:layout_width="234dp"
                 android:layout_height="112dp"
                 android:text="Manager"

@@ -48,6 +48,12 @@
         <activity android:name=".confirm_delete_request"
             android:exported="false"
             android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".manager_login_screen"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".manager_home_screen"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
 
     </application>
 

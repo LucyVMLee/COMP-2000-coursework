@@ -13,6 +13,7 @@ import android.content.Intent;
 
 public class MainActivity extends AppCompatActivity {
     private Button employeeloginbtn;
+    private Button managerloginbtn;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -24,7 +25,14 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
-
+        managerloginbtn = findViewById(R.id.managerlog);
+        managerloginbtn.setOnClickListener(new View.OnClickListener(){
+            @Override
+            public void onClick(View view){
+                Intent intent = new Intent(MainActivity.this, manager_login_screen.class );
+                startActivity(intent);
+            }
+        });
         employeeloginbtn = findViewById(R.id.employeelog);
         employeeloginbtn.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -33,6 +41,7 @@ public class MainActivity extends AppCompatActivity {
                 startActivity(intent);
             }
         });
+
     }
 
 
