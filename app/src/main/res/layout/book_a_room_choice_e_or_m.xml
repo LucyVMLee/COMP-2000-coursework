@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/employee_or_manager">
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/navigationView"
+        android:layout_width="414dp"
+        android:layout_height="113dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/textView4"
+
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:layout_marginTop="60dp"
+            android:width="420dp"
+            android:height="70dp"
+            android:background="@color/corporate_blue" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="50dp"
+                android:layout_height="61dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="0dp"
+                android:text="Logo"
+                android:textSize="20dp" />
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="250dp"
+                android:layout_height="60dp"
+
+                android:layout_marginTop="0dp"
+                android:layout_marginRight="15dp"
+                android:background="@color/white"
+                android:paddingLeft="25dp"
+                android:paddingTop="10px"
+                android:text="CompanyName"
+                android:textAlignment="center"
+                android:textColor="@color/dark_txt"
+                android:textSize="30dp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/profilebutton_main"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="0dp"
+                android:layout_marginRight="0dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/button_colour2"
+                android:textColor="@color/txt"
+                android:text="Profile" />
+
+
+        </LinearLayout>
+
+
+    </com.google.android.material.navigation.NavigationView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/navigationView"
+        app:layout_constraintStart_toStartOf="parent"
+        >
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="7dp"
+            android:paddingBottom="30dp"
+            android:text="Are you booking this for yourself or on behalf
+of an employee?"
+            android:textAlignment="center"
+            android:textColor="@color/txt"
+            android:textSize="24dp"
+            android:paddingLeft="55dp"
+            android:paddingRight="55dp"
+            />
+
+        <Button
+            android:id="@+id/choice_manager"
+            android:layout_width="200dp"
+            android:layout_height="120dp"
+            android:layout_marginLeft="105dp"
+            android:backgroundTint="@color/button_colour1"
+            android:text="Myself"
+            android:textSize="20dp"
+            android:textColor="@color/dark_txt"
+
+            app:strokeColor="@color/date_button"
+            app:strokeWidth="3dp"
+            />
+           <Button
+               android:id="@+id/choice_employee"
+               android:layout_width="200dp"
+               android:layout_height="120dp"
+               android:layout_marginLeft="105dp"
+               android:layout_marginTop="20dp"
+               android:text="An Employee"
+               android:textSize="20dp"
+               android:backgroundTint="@color/button_colour1"
+               android:textColor="@color/dark_txt"
+               app:strokeColor="@color/date_button"
+               app:strokeWidth="3dp"
+               />
+
+    </LinearLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
