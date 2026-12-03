@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/search_for_employee_booking">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <com.google.android.material.navigation.NavigationView
+            android:id="@+id/navigationView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/textView4"
+
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:layout_marginTop="60dp"
+                android:width="420dp"
+                android:height="70dp"
+                android:background="@color/corporate_blue" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="50dp"
+                    android:layout_height="61dp"
+                    android:layout_marginLeft="30dp"
+                    android:layout_marginTop="0dp"
+                    android:text="Logo"
+                    android:textSize="20dp" />
+
+                <TextView
+                    android:id="@+id/textView"
+                    android:layout_width="500dp"
+                    android:layout_height="60dp"
+                    android:layout_marginLeft="90dp"
+                    android:layout_marginTop="0dp"
+                    android:layout_marginRight="15dp"
+                    android:background="@color/white"
+                    android:paddingLeft="80dp"
+                    android:paddingTop="10px"
+                    android:paddingRight="80dp"
+                    android:text="CompanyName"
+                    android:textAlignment="center"
+                    android:textColor="@color/dark_txt"
+                    android:textSize="30dp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/profilebutton_main"
+                    android:layout_width="30dp"
+                    android:layout_height="44dp"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginTop="0dp"
+                    android:layout_marginRight="0dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="@color/button_colour2"
+                    android:text="Profile" />
+
+
+            </LinearLayout>
+
+        </com.google.android.material.navigation.NavigationView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="100sp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/backbtn"
+                android:layout_width="62dp"
+                android:layout_height="72dp"
+                android:layout_marginLeft="30sp"
+                android:backgroundTint="@color/button_colour2"
+                android:padding="0dp"
+                android:paddingTop="10dp"
+                android:text="↩︎"
+                android:textAlignment="center"
+                android:textColor="@color/txt"
+                android:textSize="30dp"
+                android:textStyle="bold"
+                app:strokeColor="@color/date_button"
+                app:strokeWidth="3dp" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/employee_search_box"
+                android:layout_width="500sp"
+                android:layout_height="61dp"
+                android:layout_marginLeft="100dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Search" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Button
+                android:id="@+id/searchButton"
+                android:layout_width="170sp"
+                android:layout_height="60sp"
+                android:layout_marginLeft="50sp"
+                android:backgroundTint="@color/button_colour2"
+                android:text="⌕"
+                android:textSize="30sp"
+                app:strokeColor="@color/date_button"
+                app:strokeWidth="3sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="200sp"
+            android:background="@drawable/outline"
+
+            android:layout_marginLeft="100sp"
+            android:layout_marginTop="10sp"
+            android:layout_marginRight="100sp"
+            android:layout_marginBottom="250sp"
+
+            >
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scrollbarStyle="insideInset"
+
+                app:strokeColor="@color/txt"
+                app:strokeWidth="4sp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+
+                    android:layout_marginLeft="5sp"
+                    android:layout_marginRight="5sp"
+                    android:layout_marginTop="10sp"
+                    >
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="60sp"
+                        android:text="Employee X"
+                        android:textSize="20sp"
+                        android:textAlignment="center"
+                        android:paddingTop="15sp"
+                        android:background="@drawable/soft_outline"
+                        android:layout_marginBottom="15sp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="60sp"
+                        android:text="Employee Y"
+                        android:textAlignment="center"
+                        android:textSize="20sp"
+                        android:paddingTop="15sp"
+                        android:background="@drawable/soft_outline"
+                        android:layout_marginBottom="15sp"/>
+                </LinearLayout>
+            </ScrollView>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
