@@ -10,59 +10,92 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 import android.content.Intent;
+import android.widget.PopupMenu;
+import android.view.MenuItem;
+import android.widget.Toast;
 
-public class employee_drop_down extends AppCompatActivity {
-    private Button profilebutton;
+public class manager_time_slots extends AppCompatActivity {
+    private Button btn9am;
+    private Button btn11am;
+    private Button btn1pm;
+    private Button btn3pm;
+    private Button btn5pm;
 
-    private Button homebtn;
-    private Button pendingrequestsbtn;
-    private Button logoutbtn;
+
+    private Button profileBtn;
+
+    private Button  custombtn;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
-        setContentView(R.layout.employee_drop_down);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.employee_drop_down), (v, insets) -> {
+        setContentView(R.layout.time_slot);
+        Toast.makeText(getApplicationContext(), "man time slots", Toast.LENGTH_LONG).show();
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.time_slot), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
-        homebtn = findViewById(R.id.homebtn);
-        homebtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent intent = new Intent(employee_drop_down.this, employee_home_screen.class);
-                startActivity(intent);
-            }
-        });
 
-        pendingrequestsbtn = findViewById(R.id.pending_requests);
-        pendingrequestsbtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent intent = new Intent(employee_drop_down.this, booking_requests.class);
-                startActivity(intent);
-            }
-        });
+        profileBtn = findViewById(R.id.profilebutton);
+        profileBtn.setOnClickListener(v ->{
+            PopupMenu popup = new PopupMenu(this, v);
+            popup.getMenuInflater().inflate(R.menu.manager_menu, popup.getMenu());
+            popup.setOnMenuItemClickListener(item -> onOptionsItemsSelected(item));
+            popup.show();
 
-        logoutbtn = findViewById(R.id.logout);
-        logoutbtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent intent = new Intent(employee_drop_down.this, logout_msg.class);
-                startActivity(intent);
-            }
-        });
-        profilebutton = findViewById(R.id.profilebutton);
-        profilebutton.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent intent = new Intent(employee_drop_down.this, employee_home_screen.class);
-                startActivity(intent);
-            }
         });
 
 
+
+        btn9am = findViewById(R.id.btn9am);
+        btn9am.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(manager_time_slots.this, manager_book_a_room.class);
+                startActivity(intent);
+            }
+        });
+        btn11am = findViewById(R.id.btn11am);
+        btn11am.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(manager_time_slots.this, manager_book_a_room.class);
+                startActivity(intent);
+            }
+        });
+        btn1pm = findViewById(R.id.btn1pm);
+        btn1pm.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(manager_time_slots.this, manager_book_a_room.class);
+                startActivity(intent);
+            }
+        });
+        btn3pm = findViewById(R.id.btn3pm);
+        btn3pm.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(manager_time_slots.this, manager_book_a_room.class);
+                startActivity(intent);
+            }
+        });
+        btn5pm = findViewById(R.id.btn5pm);
+        btn5pm.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(manager_time_slots.this, manager_book_a_room.class);
+                startActivity(intent);
+            }
+        });
+        custombtn = findViewById(R.id.custom);
+        custombtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(manager_time_slots.this, manager_book_a_room.class);
+                startActivity(intent);
+            }
+        });
 
     }
     public void boldenMe(View view){
@@ -208,10 +241,26 @@ public class employee_drop_down extends AppCompatActivity {
         }else{
             workwithButton.setBackgroundTintList(custom);
         }
-        Intent timeintent = new Intent(employee_drop_down.this, time_slot.class);
-        startActivity(timeintent);
+
 
     }
+
+    public boolean onOptionsItemsSelected(MenuItem item){
+        if(item.getItemId() == R.id.homebtn){
+            Intent intent = new Intent(this, manager_home_screen.class);
+            startActivity(intent);
+            return true;
+        }else if(item.getItemId() == R.id.pending_requests){
+            Intent intent = new Intent(this, booking_requests.class);
+            startActivity(intent);
+            return true;
+        }else if(item.getItemId() == R.id.logoutbtn){
+            Intent intent = new Intent(this, logout_msg.class);
+            startActivity(intent);
+            return true;
+        }
+        else{
+            return true;
+        }
+    }
 }
-
-

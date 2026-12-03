@@ -97,7 +97,7 @@ public class book_a_room extends AppCompatActivity {
     }
     public boolean onOptionsItemsSelected(MenuItem item){
         if(item.getItemId() == R.id.homebtn){
-            Intent intent = new Intent(this, employee_home_screen.class);
+            Intent intent = new Intent(this, manager_home_screen.class);
             startActivity(intent);
             return true;
         }else if(item.getItemId() == R.id.pending_requests){

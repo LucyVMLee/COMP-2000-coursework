@@ -54,6 +54,24 @@
         <activity android:name=".manager_home_screen"
             android:exported="false"
             android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".manager_choose_e_or_m"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".manager_book_a_room"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".manager_time_slots"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".manager_confirm_self_booking"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".manager_search_for_employees"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".manager_confirm_for_employee"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
 
     </application>
 

@@ -10,69 +10,46 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 import android.content.Intent;
+import android.widget.PopupMenu;
+import android.view.MenuItem;
+import android.widget.Toast;
 
-public class drop_down_book_a_room extends AppCompatActivity {
-    private Button profileButton;
+public class manager_book_a_room extends AppCompatActivity {
+    private Button profilebutton;
     private Button meeting1;
     private Button meeting3;
+
     private Button meeting4;
+
     private Button meeting5;
     private Button seminar2;
     private Button backbtn;
-    private Button homebtn;
-    private Button pendingrequestsbtn;
-    private Button logoutbtn;
+
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
-        setContentView(R.layout.dd_book_a_room);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.drop_down_book_a_room), (v, insets) -> {
+        setContentView(R.layout.book_a_room);
+        Toast.makeText(getApplicationContext(), "man book a room", Toast.LENGTH_LONG).show();
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.book_a_room), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+        profilebutton = findViewById(R.id.profilebutton);
+        profilebutton.setOnClickListener(v ->{
+            PopupMenu popup = new PopupMenu(this, v);
+            popup.getMenuInflater().inflate(R.menu.user_menu, popup.getMenu());
+            popup.setOnMenuItemClickListener(item -> onOptionsItemsSelected(item));
+            popup.show();
 
-        homebtn = findViewById(R.id.homebtn);
-        homebtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent intent = new Intent(drop_down_book_a_room.this, employee_home_screen.class);
-                startActivity(intent);
-            }
-        });
-
-        pendingrequestsbtn = findViewById(R.id.pending_requests);
-        pendingrequestsbtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent intent = new Intent(drop_down_book_a_room.this, booking_requests.class);
-                startActivity(intent);
-            }
-        });
-
-        logoutbtn = findViewById(R.id.logout);
-        logoutbtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent intent = new Intent(drop_down_book_a_room.this, logout_msg.class);
-                startActivity(intent);
-            }
-        });
-
-        profileButton = findViewById(R.id.profilebutton);
-        profileButton.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Intent intent = new Intent(drop_down_book_a_room.this, book_a_room.class);
-                startActivity(intent);
-            }
         });
         backbtn = findViewById(R.id.backbtn);
         backbtn.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Intent intent = new Intent(drop_down_book_a_room.this, time_slot.class);
+                Intent intent = new Intent(manager_book_a_room.this, manager_time_slots.class);
                 startActivity(intent);
             }
         });
@@ -80,7 +57,7 @@ public class drop_down_book_a_room extends AppCompatActivity {
         meeting1.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Intent intent = new Intent(drop_down_book_a_room.this, confirm_booking_request.class);
+                Intent intent = new Intent(manager_book_a_room.this, manager_choose_e_or_m.class);
                 startActivity(intent);
             }
         });
@@ -88,7 +65,7 @@ public class drop_down_book_a_room extends AppCompatActivity {
         meeting3.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Intent intent = new Intent(drop_down_book_a_room.this, confirm_booking_request.class);
+                Intent intent = new Intent(manager_book_a_room.this, manager_choose_e_or_m.class);
                 startActivity(intent);
             }
         });
@@ -96,7 +73,7 @@ public class drop_down_book_a_room extends AppCompatActivity {
         meeting4.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Intent intent = new Intent(drop_down_book_a_room.this, confirm_booking_request.class);
+                Intent intent = new Intent(manager_book_a_room.this, manager_choose_e_or_m.class);
                 startActivity(intent);
             }
         });
@@ -104,7 +81,7 @@ public class drop_down_book_a_room extends AppCompatActivity {
         meeting5.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Intent intent = new Intent(drop_down_book_a_room.this, confirm_booking_request.class);
+                Intent intent = new Intent(manager_book_a_room.this, manager_choose_e_or_m.class);
                 startActivity(intent);
             }
         });
@@ -112,9 +89,30 @@ public class drop_down_book_a_room extends AppCompatActivity {
         seminar2.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Intent intent = new Intent(drop_down_book_a_room.this, confirm_booking_request.class);
+                Intent intent = new Intent(manager_book_a_room.this, manager_choose_e_or_m.class);
                 startActivity(intent);
             }
         });
 
-    }}
+
+
+    }
+    public boolean onOptionsItemsSelected(MenuItem item){
+        if(item.getItemId() == R.id.homebtn){
+            Intent intent = new Intent(this, manager_home_screen.class);
+            startActivity(intent);
+            return true;
+        }else if(item.getItemId() == R.id.pending_requests){
+            Intent intent = new Intent(this, booking_requests.class);
+            startActivity(intent);
+            return true;
+        }else if(item.getItemId() == R.id.logoutbtn){
+            Intent intent = new Intent(this, logout_msg.class);
+            startActivity(intent);
+            return true;
+        }
+        else{
+            return true;
+        }
+    }
+}

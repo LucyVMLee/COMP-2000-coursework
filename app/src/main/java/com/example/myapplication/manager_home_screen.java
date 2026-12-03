@@ -51,7 +51,7 @@ public class manager_home_screen extends AppCompatActivity {
 
     public boolean onOptionsItemsSelected(MenuItem item){
         if(item.getItemId() == R.id.homebtn){
-            Intent intent = new Intent(this, employee_home_screen.class);
+            Intent intent = new Intent(this, manager_home_screen.class);
             startActivity(intent);
             return true;
         }else if(item.getItemId() == R.id.pending_requests){
@@ -212,7 +212,7 @@ public class manager_home_screen extends AppCompatActivity {
         }else{
             workwithButton.setBackgroundTintList(custom);
         }
-        Intent timeintent = new Intent(manager_home_screen.this, time_slot.class);
+        Intent timeintent = new Intent(manager_home_screen.this, manager_time_slots.class);
         startActivity(timeintent);
 
     }
