@@ -16,7 +16,7 @@ import android.widget.Toast;
 
 public class manager_confirm_for_employee extends AppCompatActivity {
     private Button profilebtn;
-    private Button backbutton;
+    private Button backbutton, confirmbtn;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -45,6 +45,14 @@ public class manager_confirm_for_employee extends AppCompatActivity {
             @Override
             public void onClick(View view) {
                 Intent intent = new Intent(manager_confirm_for_employee.this, manager_search_for_employees.class);//change to managerconfirmself
+                startActivity(intent);
+            }
+        });
+        confirmbtn = findViewById(R.id.confirm_button);
+        confirmbtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(manager_confirm_for_employee.this, manager_success_for_employee_booking.class);//change to managerconfirmself
                 startActivity(intent);
             }
         });

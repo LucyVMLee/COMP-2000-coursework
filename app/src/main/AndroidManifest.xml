@@ -21,58 +21,79 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity android:name=".employee_login_screen"
+        <activity
+            android:name=".employee_login_screen"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".employee_home_screen"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".employee_home_screen"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".time_slot"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".time_slot"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".logout_msg"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".logout_msg"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".book_a_room"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".book_a_room"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".confirm_booking_request"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".confirm_booking_request"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".booking_successful"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".booking_successful"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".booking_requests"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".booking_requests"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".confirm_delete_request"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".confirm_delete_request"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".manager_login_screen"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".manager_login_screen"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".manager_home_screen"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".manager_home_screen"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".manager_choose_e_or_m"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".manager_choose_e_or_m"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".manager_book_a_room"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".manager_book_a_room"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".manager_time_slots"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".manager_time_slots"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".manager_confirm_self_booking"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".manager_confirm_self_booking"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".manager_search_for_employees"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".manager_search_for_employees"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-        <activity android:name=".manager_confirm_for_employee"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".manager_confirm_for_employee"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"/>
-
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".manager_success_for_employee_booking"
+            android:exported="false"
+            android:theme="@style/Theme.MyApplication"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
