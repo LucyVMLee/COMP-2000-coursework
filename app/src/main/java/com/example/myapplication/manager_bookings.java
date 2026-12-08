@@ -1,0 +1,78 @@
+package com.example.myapplication;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
+import androidx.activity.EdgeToEdge;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
+import android.content.Intent;
+import android.widget.PopupMenu;
+import android.view.MenuItem;
+
+public class manager_bookings extends AppCompatActivity {
+    private Button profilebutton;
+    private Button delete1, delete2;
+
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
+        setContentView(R.layout.manager_bookings);
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.manager_bookings), (v, insets) -> {
+            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            return insets;
+        });
+        profilebutton = findViewById(R.id.profilebutton_main);
+        profilebutton.setOnClickListener(v -> {
+            PopupMenu popup = new PopupMenu(this, v);
+            popup.getMenuInflater().inflate(R.menu.manager_menu, popup.getMenu());
+            popup.setOnMenuItemClickListener(item -> onOptionsItemsSelected(item));
+            popup.show();
+
+        });
+        delete1 = findViewById(R.id.deletebtn1);
+        delete1.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(manager_bookings.this, manager_confirm_booking_delete.class);//change to deletepge
+                startActivity(intent);
+            }
+        });
+        delete2 = findViewById(R.id.deletebtn2);
+        delete2.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(manager_bookings.this, booking_requests.class);//change to deletepge
+                startActivity(intent);
+            }
+        });
+
+    }
+    public boolean onOptionsItemsSelected(MenuItem item){
+        if(item.getItemId() == R.id.homebtn){
+            Intent intent = new Intent(this, manager_home_screen.class);
+            startActivity(intent);
+            return true;
+        }else if(item.getItemId() == R.id.pending_requests){
+            Intent intent = new Intent(this, booking_requests.class);
+            startActivity(intent);
+            return true;
+        }else if(item.getItemId() == R.id.logoutbtn){
+            Intent intent = new Intent(this, logout_msg.class);
+            startActivity(intent);
+            return true;
+        }else if(item.getItemId() == R.id.my_bookings){
+            Intent intent = new Intent(this, manager_bookings.class);
+            startActivity(intent);
+            return true;
+        }
+        else{
+            return true;
+        }
+    }
+}

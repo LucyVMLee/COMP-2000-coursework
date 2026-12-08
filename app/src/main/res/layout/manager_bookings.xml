@@ -2,7 +2,8 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    xmlns:app="http://schemas.android.com/apk/res-auto">
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/manager_bookings">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -91,7 +92,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
-                    android:background="@drawable/booking_outline">
+                    android:background="@drawable/booking_outline"
+                    android:layout_marginBottom="20sp">
                     <LinearLayout
                         android:layout_width="225sp"
                         android:layout_height="wrap_content"
@@ -116,22 +118,56 @@
                             android:textSize="18sp"/>
                     </LinearLayout>
                     <Button
+                        android:id="@+id/deletebtn1"
                         android:layout_width="125sp"
                         android:layout_height="60sp"
                         android:text="Delete"
                         android:textSize="14sp"
-                        android:layout_marginTop="35sp"/>
+                        android:layout_marginTop="35sp"
+                        android:backgroundTint="@color/date_button"
+                        app:strokeWidth = "2sp"
+                        app:strokeColor = "@color/dark_txt"/>
                 </LinearLayout>
 
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:orientation="horizontal">
+                    android:orientation="horizontal"
+                    android:background="@drawable/booking_outline"
+                    android:layout_marginBottom="20sp">
                     <LinearLayout
-                        android:layout_width="match_parent"
+                        android:layout_width="225sp"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical"/>
-
+                        android:orientation="vertical"
+                        android:layout_marginLeft="25sp"
+                        android:layout_marginTop="20sp"
+                        android:layout_marginBottom="20sp">
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Meeting room X"
+                            android:textSize="18sp"/>
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Date and Time: 11am 11/09/2026"
+                            android:textSize="18sp"/>
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="For: Me/employee"
+                            android:textSize="18sp"/>
+                    </LinearLayout>
+                    <Button
+                        android:id="@+id/deletebtn2"
+                        android:layout_width="125sp"
+                        android:layout_height="60sp"
+                        android:text="Delete"
+                        android:textSize="14sp"
+                        android:layout_marginTop="35sp"
+                        android:backgroundTint="@color/date_button"
+                        app:strokeWidth = "2sp"
+                        app:strokeColor = "@color/dark_txt"/>
                 </LinearLayout>
             </LinearLayout>
         </ScrollView>

@@ -92,8 +92,16 @@
         <activity
             android:name=".manager_success_for_employee_booking"
             android:exported="false"
-            android:theme="@style/Theme.MyApplication"
             android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".manager_bookings"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".manager_confirm_booking_delete"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".manager_success_delete_booking"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
     </application>
 
 </manifest>

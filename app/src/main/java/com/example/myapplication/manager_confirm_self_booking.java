@@ -41,7 +41,7 @@ public class manager_confirm_self_booking extends AppCompatActivity {
         gotootherbookings.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Intent intent = new Intent(manager_confirm_self_booking.this, booking_requests.class);//change to managerconfirmself
+                Intent intent = new Intent(manager_confirm_self_booking.this, manager_bookings.class);//change to managerconfirmself
                 startActivity(intent);
             }
         });
@@ -57,6 +57,10 @@ public class manager_confirm_self_booking extends AppCompatActivity {
             return true;
         }else if(item.getItemId() == R.id.logoutbtn){
             Intent intent = new Intent(this, logout_msg.class);
+            startActivity(intent);
+            return true;
+        }else if(item.getItemId() == R.id.my_bookings){
+            Intent intent = new Intent(this, manager_bookings.class);
             startActivity(intent);
             return true;
         }

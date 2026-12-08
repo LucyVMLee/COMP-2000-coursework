@@ -258,6 +258,10 @@ public class manager_time_slots extends AppCompatActivity {
             Intent intent = new Intent(this, logout_msg.class);
             startActivity(intent);
             return true;
+        }else if(item.getItemId() == R.id.my_bookings){
+            Intent intent = new Intent(this, manager_bookings.class);
+            startActivity(intent);
+            return true;
         }
         else{
             return true;
