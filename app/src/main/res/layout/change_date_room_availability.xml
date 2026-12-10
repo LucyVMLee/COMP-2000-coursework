@@ -71,7 +71,32 @@
         </LinearLayout>
 
     </com.google.android.material.navigation.NavigationView>
-
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20sp">
+            <Button
+                android:id="@+id/backbtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="25dp"
+                android:layout_marginLeft="25sp"
+                android:backgroundTint="@color/date_button"
+                android:paddingTop="10dp"
+                android:text="↩︎"
+                android:textAlignment="center"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:textColor="@color/white"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Change the date"
+                android:textStyle="bold"
+                android:textSize="24sp"
+                android:textColor="@color/txt"/>
+        </LinearLayout>
         <DatePicker
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

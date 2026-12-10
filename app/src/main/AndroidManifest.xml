@@ -108,6 +108,11 @@
         <activity android:name=".change_date_room_availability"
             android:exported="false"
             android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".change_room_for_availability"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".more_info_room_availability"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
     </application>
-
 </manifest>

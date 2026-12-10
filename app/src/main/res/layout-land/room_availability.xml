@@ -136,6 +136,7 @@
                         android:textSize="22sp" />
                 </LinearLayout>
                 <Button
+                    android:id="@+id/change_room"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
 

@@ -125,6 +125,7 @@
                     android:textSize="22sp"
                     android:layout_marginRight="20sp"/>
                 <Button
+                    android:id="@+id/change_room"
                     android:layout_width="100sp"
                     android:layout_height="wrap_content"
                     android:backgroundTint="@color/button_colour2"

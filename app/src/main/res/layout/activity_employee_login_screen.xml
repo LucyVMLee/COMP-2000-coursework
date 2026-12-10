@@ -50,17 +50,18 @@
                 android:layout_height="wrap_content"
                 android:orientation="horizontal"
                 android:layout_marginBottom="30dp">
+
                 <Button
                     android:id="@+id/backbtn"
                     android:layout_width="62dp"
                     android:layout_height="72dp"
+                    android:layout_marginRight="65dp"
+                    android:backgroundTint="@color/date_button"
                     android:paddingTop="10dp"
                     android:text="↩︎"
                     android:textAlignment="center"
                     android:textSize="30dp"
-                    android:textStyle="bold"
-                    android:layout_marginRight="65dp"
-                    android:backgroundTint="@color/date_button"/>
+                    android:textStyle="bold" />
 
                 <TextView
                     android:id="@+id/textView6"
