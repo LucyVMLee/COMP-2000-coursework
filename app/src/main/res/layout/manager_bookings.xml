@@ -169,6 +169,10 @@
                         app:strokeWidth = "2sp"
                         app:strokeColor = "@color/dark_txt"/>
                 </LinearLayout>
+                <DatePicker
+                    android:layout_width="200sp"
+                    android:layout_height="wrap_content"
+                    android:datePickerMode="spinner" />
             </LinearLayout>
         </ScrollView>
     </LinearLayout>
