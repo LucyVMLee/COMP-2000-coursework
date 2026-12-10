@@ -102,6 +102,12 @@
         <activity android:name=".manager_success_delete_booking"
             android:exported="false"
             android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".room_availability"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".change_date_room_availability"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
     </application>
 
 </manifest>

@@ -72,6 +72,10 @@ public class manager_confirm_for_employee extends AppCompatActivity {
             Intent intent = new Intent(this, logout_msg.class);
             startActivity(intent);
             return true;
+        }else if(item.getItemId() == R.id.room_availabilities){
+            Intent intent = new Intent(this, room_availability.class);
+            startActivity(intent);
+            return true;
         }
         else{
             return true;

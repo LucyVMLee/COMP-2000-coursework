@@ -3,6 +3,7 @@
 
     <style name="DatePicker1" parent="ThemeOverlay.AppCompat.Dialog">
         <item name="android:colorControlActivated">@color/date_button</item>
+        <item name="android:headerBackground">@color/date_button</item>
     </style>
 
 
