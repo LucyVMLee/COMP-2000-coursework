@@ -39,7 +39,7 @@ public class room_availability_choose_time extends AppCompatActivity {
         btn9am.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Intent intent = new Intent(room_availability_choose_time.this, manager_choose_e_or_m.class);//change to employeerequests
+                Intent intent = new Intent(room_availability_choose_time.this, room_avail_e_or_m.class);//change to employeerequests
                 startActivity(intent);
             }
         });
@@ -47,7 +47,7 @@ public class room_availability_choose_time extends AppCompatActivity {
         btn11am.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Intent intent = new Intent(room_availability_choose_time.this, manager_choose_e_or_m.class);//change to employeerequests
+                Intent intent = new Intent(room_availability_choose_time.this, room_avail_e_or_m.class);//change to employeerequests
                 startActivity(intent);
             }
         });
@@ -56,7 +56,7 @@ public class room_availability_choose_time extends AppCompatActivity {
         btn1pm.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Intent intent = new Intent(room_availability_choose_time.this, manager_choose_e_or_m.class);//change to employeerequests
+                Intent intent = new Intent(room_availability_choose_time.this, room_avail_e_or_m.class);//change to employeerequests
                 startActivity(intent);
             }
         });
@@ -64,7 +64,7 @@ public class room_availability_choose_time extends AppCompatActivity {
         btn3pm.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Intent intent = new Intent(room_availability_choose_time.this, manager_choose_e_or_m.class);//change to employeerequests
+                Intent intent = new Intent(room_availability_choose_time.this, room_avail_e_or_m.class);//change to employeerequests
                 startActivity(intent);
             }
         });

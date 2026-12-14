@@ -14,11 +14,18 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 import android.content.Intent;
 import android.widget.PopupMenu;
+import android.widget.DatePicker;
 import android.widget.Toast;
+
+import java.util.Calendar;
+import androidx.fragment.app.Fragment;
+import androidx.fragment.app.FragmentManager;
+import androidx.fragment.app.FragmentTransaction;
+
+
 
 public class manager_home_screen extends AppCompatActivity {
     private Button profilebutton;
-
 
 
     @Override
@@ -43,8 +50,33 @@ public class manager_home_screen extends AppCompatActivity {
 
         });
 
+        Calendar today = Calendar.getInstance();
+
+        DatePicker datePicker = findViewById(R.id.datePicker);
+        datePicker.init(
+                today.get(Calendar.YEAR),
+                today.get(Calendar.MONTH),
+                today.get(Calendar.DAY_OF_MONTH),
+                new DatePicker.OnDateChangedListener(){
+                    @Override
+                            public void onDateChanged(DatePicker view, int year, int month, int day){
+                        Toast.makeText(getApplicationContext(), "This a toast message", Toast.LENGTH_SHORT).show();
+                        dateFragment(new time_slots());
+            }
+        }
+        );
 
 
+
+
+    }
+    public void dateFragment(Fragment fragment){
+        FragmentManager fragmentManager = getSupportFragmentManager();
+
+        FragmentTransaction fragmentTransaction = fragmentManager.beginTransaction();
+
+        fragmentTransaction.replace(R.id.fragment_layout, fragment);
+        fragmentTransaction.commit();
     }
 
 

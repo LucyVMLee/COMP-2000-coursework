@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".time_slots">
+
+    <!-- TODO: Update blank fragment layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:textAlignment="center"
+            android:text="Pick a time"
+            android:textSize="25dp"
+            android:textColor="@color/corporate_blue"
+            android:textStyle="bold"
+            />
+        <androidx.gridlayout.widget.GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:layout_marginRight="30dp"
+            android:paddingLeft="30dp"
+            >
+
+
+
+            <Button
+                android:id="@+id/btn9am"
+                android:layout_width="100dp"
+                android:layout_height="60dp"
+                android:layout_marginRight="10dp"
+                android:layout_marginLeft="10dp"
+                android:text="9:00"
+                app:layout_column="0"
+                app:layout_row="0"
+                />
+            <Button
+                android:id="@+id/btn11am"
+                android:layout_width="100dp"
+                android:layout_height="60dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:text="11:00"
+                android:padding="5dp"
+                app:layout_column="1"
+                app:layout_row="0"/>
+
+            <Button
+                android:id="@+id/btn1pm"
+                android:layout_width="100dp"
+                android:layout_height="60dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:padding="5dp"
+                android:text="13:00"
+                app:layout_column="2"
+                app:layout_row="0" />
+            <Button
+                android:id="@+id/btn3pm"
+                android:layout_width="100dp"
+                android:layout_height="60dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:padding="5dp"
+                android:text="15:00"
+                app:layout_column="0"
+                app:layout_row="1" />
+            <Button
+                android:id="@+id/btn5pm"
+                android:layout_width="100dp"
+                android:layout_height="60dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:padding="5dp"
+                android:text="17:00"
+                app:layout_column="1"
+                app:layout_row="1" />
+            <Button
+                android:id="@+id/custom"
+                android:layout_width="100dp"
+                android:layout_height="60dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:padding="5dp"
+                android:text="Custom"
+                app:layout_column="2"
+                app:layout_row="1" />
+
+        </androidx.gridlayout.widget.GridLayout>
+
+    </LinearLayout>
+</FrameLayout>
