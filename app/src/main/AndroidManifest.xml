@@ -114,5 +114,8 @@
         <activity android:name=".more_info_room_availability"
             android:exported="false"
             android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".room_availability_choose_time"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
     </application>
 </manifest>

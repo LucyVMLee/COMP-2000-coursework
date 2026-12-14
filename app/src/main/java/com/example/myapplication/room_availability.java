@@ -14,7 +14,7 @@ import android.view.MenuItem;
 
 public class room_availability extends AppCompatActivity {
     private Button profilebutton;
-    private Button changedate, changeroom, moreinfo;
+    private Button changedate, changeroom, moreinfo, bookthisroom;
 
 
     @Override
@@ -57,6 +57,14 @@ public class room_availability extends AppCompatActivity {
             @Override
             public void onClick(View view) {
                 Intent intent = new Intent(room_availability.this, more_info_room_availability.class);//change to employeerequests
+                startActivity(intent);
+            }
+        });
+        bookthisroom = findViewById(R.id.book_this_room);
+        bookthisroom.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(room_availability.this, room_availability_choose_time.class);//change to employeerequests
                 startActivity(intent);
             }
         });

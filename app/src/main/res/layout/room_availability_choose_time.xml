@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/room_avail_choose_time">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/navigationView"
+        android:layout_width="414dp"
+        android:layout_height="113dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/textView4"
+
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:layout_marginTop="60dp"
+            android:width="420dp"
+            android:height="70dp"
+            android:background="@color/corporate_blue" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="50dp"
+                android:layout_height="61dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="0dp"
+                android:text="Logo"
+                android:textSize="20dp" />
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="250dp"
+                android:layout_height="60dp"
+
+                android:layout_marginTop="0dp"
+                android:layout_marginRight="15dp"
+                android:background="@color/white"
+                android:paddingLeft="25dp"
+                android:paddingTop="10px"
+                android:text="CompanyName"
+                android:textAlignment="center"
+                android:textColor="@color/dark_txt"
+                android:textSize="30dp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/profilebutton_main"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginLeft="0dp"
+                android:layout_marginTop="0dp"
+                android:layout_marginRight="0dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/button_colour2"
+                android:textColor="@color/txt"
+                android:text="Profile" />
+
+
+        </LinearLayout>
+
+    </com.google.android.material.navigation.NavigationView>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/backbtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="25dp"
+                android:layout_marginLeft="25sp"
+                android:backgroundTint="@color/date_button"
+                android:paddingTop="10dp"
+                android:text="↩︎"
+                android:textAlignment="center"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="24sp"
+                android:text="Pick a time"
+                android:textStyle="bold"/>
+
+
+        </LinearLayout>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="You want to book meeting room X on 11th september 2026"
+            android:textSize="20sp"
+            android:textAlignment="center"
+            android:layout_marginTop="15sp"
+            android:layout_marginRight="40sp"
+            android:layout_marginLeft="40sp"
+            android:lineSpacingExtra="5sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Please pick a time slot:"
+            android:textSize="20sp"
+            android:layout_marginTop="20sp"
+            android:textAlignment="center"
+            android:layout_marginBottom="15sp"/>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10sp"
+            android:layout_marginBottom="5sp"
+            >
+            <Button
+                android:id="@+id/btn9am"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="9am - 11am"
+                android:backgroundTint="@color/button_colour2"
+                android:layout_marginRight="5sp"
+                app:strokeWidth = "2sp"
+                app:strokeColor = "@color/dark_txt"/>
+            <Button
+                android:id="@+id/btn11am"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="11am - 1pm"
+                android:backgroundTint="@color/button_colour2"
+                android:layout_marginRight="5sp"
+                app:strokeWidth = "2sp"
+                app:strokeColor = "@color/dark_txt"/>
+            <Button
+                android:id="@+id/btn1pm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1pm - 3pm"
+                android:backgroundTint="@color/button_colour2"
+                app:strokeWidth = "2sp"
+                app:strokeColor = "@color/dark_txt"/>
+        </LinearLayout>
+        <Button
+            android:id="@+id/btn3pm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3pm - 5pm"
+            android:backgroundTint="@color/button_colour2"
+            android:layout_marginRight="150sp"
+            android:layout_marginLeft="140sp"
+            app:strokeWidth = "2sp"
+            app:strokeColor = "@color/dark_txt"/>
+
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
