@@ -115,7 +115,7 @@ public class change_room_for_availability extends AppCompatActivity {
             startActivity(intent);
             return true;
         }else if(item.getItemId() == R.id.pending_requests){
-            Intent intent = new Intent(this, booking_requests.class);
+            Intent intent = new Intent(this, manager_employee_requests.class);
             startActivity(intent);
             return true;
         }else if(item.getItemId() == R.id.logoutbtn){
@@ -126,13 +126,11 @@ public class change_room_for_availability extends AppCompatActivity {
             Intent intent = new Intent(this, manager_bookings.class);
             startActivity(intent);
             return true;
-        }
-        else if(item.getItemId() == R.id.room_availabilities){
+        }else if(item.getItemId() == R.id.room_availabilities){
             Intent intent = new Intent(this, room_availability.class);
             startActivity(intent);
             return true;
         }
-
         else{
             return true;
         }

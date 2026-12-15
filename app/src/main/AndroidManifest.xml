@@ -120,5 +120,8 @@
         <activity android:name=".room_avail_e_or_m"
             android:exported="false"
             android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".manager_employee_requests"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
     </application>
 </manifest>

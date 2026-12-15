@@ -73,11 +73,11 @@ public class manager_choose_e_or_m extends AppCompatActivity {
     }
     public boolean onOptionsItemsSelected(MenuItem item){
         if(item.getItemId() == R.id.homebtn){
-            Intent intent = new Intent(this, employee_home_screen.class);
+            Intent intent = new Intent(this, manager_home_screen.class);
             startActivity(intent);
             return true;
         }else if(item.getItemId() == R.id.pending_requests){
-            Intent intent = new Intent(this, booking_requests.class);
+            Intent intent = new Intent(this, manager_employee_requests.class);
             startActivity(intent);
             return true;
         }else if(item.getItemId() == R.id.logoutbtn){

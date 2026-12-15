@@ -61,15 +61,19 @@ public class manager_confirm_for_employee extends AppCompatActivity {
     }
     public boolean onOptionsItemsSelected(MenuItem item){
         if(item.getItemId() == R.id.homebtn){
-            Intent intent = new Intent(this, employee_home_screen.class);
+            Intent intent = new Intent(this, manager_home_screen.class);
             startActivity(intent);
             return true;
         }else if(item.getItemId() == R.id.pending_requests){
-            Intent intent = new Intent(this, booking_requests.class);
+            Intent intent = new Intent(this, manager_employee_requests.class);
             startActivity(intent);
             return true;
         }else if(item.getItemId() == R.id.logoutbtn){
             Intent intent = new Intent(this, logout_msg.class);
+            startActivity(intent);
+            return true;
+        }else if(item.getItemId() == R.id.my_bookings){
+            Intent intent = new Intent(this, manager_bookings.class);
             startActivity(intent);
             return true;
         }else if(item.getItemId() == R.id.room_availabilities){

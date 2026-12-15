@@ -4,10 +4,8 @@
         android:id="@+id/homebtn"/>
     <item  android:title="My bookings"
         android:id="@+id/my_bookings"/>
-    <item android:title="Pending employee reyqests"
+    <item android:title="Pending employee requests"
         android:id="@+id/pending_requests"/>
-    <item android:title="Employee delete booking requests"
-        android:id="@+id/delete_requests"/>
     <item android:title="Room availabilitiy"
         android:id="@+id/room_availabilities"/>
     <item android:title="Help"

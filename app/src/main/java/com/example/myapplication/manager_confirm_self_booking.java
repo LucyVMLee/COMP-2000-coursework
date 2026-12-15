@@ -52,7 +52,7 @@ public class manager_confirm_self_booking extends AppCompatActivity {
             startActivity(intent);
             return true;
         }else if(item.getItemId() == R.id.pending_requests){
-            Intent intent = new Intent(this, booking_requests.class);
+            Intent intent = new Intent(this, manager_employee_requests.class);
             startActivity(intent);
             return true;
         }else if(item.getItemId() == R.id.logoutbtn){
